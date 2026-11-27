@@ -3,7 +3,7 @@
 Золото, сердца репутации, опыт и уровень таверны, автопополнение еды и запасов, бесплатные помощники, пауза времени и ускоренный бег для **Rekindled: Cozy Tavern Life** (`build 26897379`, Windows и Steam Deck).
 
 ## Скачать
-- **[Полное издание 2-в-1 (перевод + «Книга трактирщика») на Boosty (ранний доступ 7 дней: подписка от 120 ₽ или разовая покупка 120 ₽, далее открыто всем)](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976?utm_source=github&utm_medium=readme&utm_campaign=rekindled)**
+- **[Полное издание 2-в-1 (перевод + «Книга трактирщика») на Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)** (ранний доступ 7 дней: подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`, откроется всем **4 декабря 2026**)
 - **[Таблица .CT и стартовое сохранение на GitHub Releases](https://github.com/neoru-droid/rekindled-mod-ru/releases)**
 - **[Отдельный русификатор текста и шрифтов](https://github.com/neoru-droid/rekindled-ru)**
 
@@ -59,9 +59,9 @@
 
 Заметили баг после патча игры - пишите в [Issues](https://github.com/neoru-droid/rekindled-mod-ru/issues).
 
-Предложить свою игру в очередь (350 ₽) или заказать разбор вне очереди (750 ₽) можно на [Boosty](https://boosty.to/cd_tixo?utm_source=github&utm_medium=readme&utm_campaign=order_game).
+Предложить свою игру в очередь (`350 ₽`) или заказать разбор вне очереди (`750 ₽`) можно на [Boosty](https://boosty.to/cd_tixo) (подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`).
 
-Все проекты автора: [каталог на сайте](https://neoru-droid.github.io/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec?utm_source=github&utm_medium=readme&utm_campaign=rekindled) · [Telegram](https://t.me/neoru_droid)
+Все проекты автора: [каталог на сайте](https://neoru-droid.github.io/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram (@neoru_droid)](https://t.me/neoru_droid)
 
 Лицензия: [MIT](LICENSE)
 
