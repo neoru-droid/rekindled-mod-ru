@@ -1,5 +1,7 @@
 # Rekindled: Cozy Tavern Life - Книга трактирщика, таблица .CT и сохранение (v1.0)
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/rekindled/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)**
+
 Золото, сердца репутации, опыт и уровень таверны, автопополнение еды и запасов, бесплатные помощники, пауза времени и ускоренный бег для **Rekindled: Cozy Tavern Life** (`build 26897379`, Windows и Steam Deck).
 
 ## Скачать
