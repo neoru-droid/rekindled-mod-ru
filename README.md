@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/rekindled/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)
+
+# Rekindled: Cozy Tavern Life - Mod Menu & Cheat Engine Table (.CT)
+
+Innkeeper's Book mod menu (16 options), 8-script .CT table, and Day 1 starter save, plus 1,630-key Russian localization and 4 Cyrillic fonts.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- 1,630 Russian translation keys (UI, tavern book, Draco dialogue) and 4 Cyrillic fonts (Alice, Lora, Balsamiq Sans, Bellota Text)
+- Innkeeper's Book mod menu (16 options): live HUD gold and hearts, tavern level, auto-restock, day freeze, helpers, and sprint speed
+- Rekindled_RU_v1.0.CT table (8 scripts) and Day 1 starter save (50,050 gold, 2,500 hearts, level 10 tavern)
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [Rekindled-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/d4431115596fc941b29fed119f042e4526b005bb1a3d9cb38647860d72389667) · [Rekindled-Full-RU-v1.0.zip - 1/67](https://www.virustotal.com/gui/file/338dc68885dd9513d6a3a97a65cdfc925fdde9ec8373d33764800d04123e56b3)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/rekindled/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # Rekindled: Cozy Tavern Life - Книга трактирщика, таблица .CT и сохранение (v1.0)
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/rekindled/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)**
