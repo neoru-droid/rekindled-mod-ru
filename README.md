@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `winhttp.dll` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [Rekindled-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/d4431115596fc941b29fed119f042e4526b005bb1a3d9cb38647860d72389667) · [Rekindled-Full-RU-v1.0.zip - 1/67](https://www.virustotal.com/gui/file/338dc68885dd9513d6a3a97a65cdfc925fdde9ec8373d33764800d04123e56b3)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/rekindled/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -47,8 +47,8 @@ VirusTotal: [Rekindled-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/d
 
 ## Установка
 
-1. **Сборка 2-в-1 (Windows):** распакуйте `Rekindled-Full-RU-v1.0.zip` и запустите `Rekindled-Full-RU-Setup.exe`.
-2. **Только мод-меню (Windows):** распакуйте `Rekindled-Trainer-RU-v1.0.zip` и запустите `Rekindled-Trainer-Setup.exe` -> **«Установить мод-меню»**.
+1. **Сборка 2-в-1 (Windows):** распакуйте `Rekindled-Full-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)`.
+2. **Только мод-меню (Windows):** распакуйте `Rekindled-Trainer-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)` -> **«Установить мод-меню»**.
 3. **Steam Deck / Linux (Proton):** выполните `sh install-steamdeck.sh`.
 4. В игре открывайте «Книгу трактирщика» клавишей `F1`, `F2` или `L3 + R3` на геймпаде.
 5. **Удаление:** запустите установщик и нажмите **«Удалить мод-меню»** (или `sh install-steamdeck.sh --uninstall`).
