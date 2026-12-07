@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/rekindled/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/rekindled/)
 
 # Rekindled: Cozy Tavern Life - Mod Menu & Cheat Engine Table (.CT)
 
 Innkeeper's Book mod menu (16 options), 8-script .CT table, and Day 1 starter save, plus 1,630-key Russian localization and 4 Cyrillic fonts.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/rekindled/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/rekindled-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `winhttp.dll` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+2. On Windows extract and use `winhttp.dll`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [Rekindled-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/d4431115596fc941b29fed119f042e4526b005bb1a3d9cb38647860d72389667) · [Rekindled-Full-RU-v1.0.zip - 1/67](https://www.virustotal.com/gui/file/338dc68885dd9513d6a3a97a65cdfc925fdde9ec8373d33764800d04123e56b3)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/rekindled/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/rekindled/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,21 +37,24 @@ VirusTotal: [Rekindled-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/d
 
 # Rekindled: Cozy Tavern Life - Книга трактирщика, таблица .CT и сохранение (v1.0)
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/rekindled/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)**
-
 Золото, сердца репутации, опыт и уровень таверны, автопополнение еды и запасов, бесплатные помощники, пауза времени и ускоренный бег для **Rekindled: Cozy Tavern Life** (`build 26897379`, Windows и Steam Deck).
 
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/rekindled/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/rekindled-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
 ## Скачать
-- **[Мод-меню «Книга трактирщика» на GitHub Releases](https://github.com/neoru-droid/rekindled-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)**
-- **[Таблица .CT и стартовое сохранение на GitHub Releases](https://github.com/neoru-droid/rekindled-mod-ru/releases)**
-- **[Отдельный русификатор текста и шрифтов](https://github.com/neoru-droid/rekindled-ru)**
+
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/rekindled/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/rekindled-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Rekindled: Cozy Tavern Life - Книга трактирщика](docs/screenshots/cover_wide.png)
 
 ## Установка
 
-1. **Полный архив (Windows):** распакуйте `Rekindled-Full-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)`.
-2. **Только мод-меню (Windows):** распакуйте `Rekindled-Trainer-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)` -> **«Установить мод-меню»**.
+1. **Полный архив (Windows):** распакуйте `Rekindled-Full-RU-v1.0.zip` и запустите `winhttp.dll`.
+2. **Только мод-меню (Windows):** распакуйте `Rekindled-Trainer-RU-v1.0.zip` и запустите `winhttp.dll` -> **«Установить мод-меню»**.
 3. **Steam Deck / Linux (Proton):** выполните `sh install-steamdeck.sh`.
 4. В игре открывайте «Книгу трактирщика» клавишей `F1`, `F2` или `L3 + R3` на геймпаде.
 5. **Удаление:** запустите установщик и нажмите **«Удалить мод-меню»** (или `sh install-steamdeck.sh --uninstall`).
