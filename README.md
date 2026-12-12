@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/rekindled/)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.com/games/rekindled/)
 
 # Rekindled: Cozy Tavern Life - Mod Menu & Cheat Engine Table (.CT)
 
 Innkeeper's Book mod menu (16 options), 8-script .CT table, and Day 1 starter save, plus 1,630-key Russian localization and 4 Cyrillic fonts.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/rekindled/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/rekindled/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/rekindled-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)
 
@@ -26,9 +26,9 @@ VirusTotal: [Rekindled-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/d
 
 ## Links
 
-- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/rekindled/)
+- [Showcase (demo & screenshots)](https://neoru-droid.com/games/rekindled/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -39,13 +39,13 @@ VirusTotal: [Rekindled-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/d
 
 Золото, сердца репутации, опыт и уровень таверны, автопополнение еды и запасов, бесплатные помощники, пауза времени и ускоренный бег для **Rekindled: Cozy Tavern Life** (`build 26897379`, Windows и Steam Deck).
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/rekindled/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/rekindled/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/rekindled-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/rekindled/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/rekindled/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/rekindled-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -103,7 +103,7 @@ VirusTotal: [Rekindled-RU-v1.0.zip - 2/66](https://www.virustotal.com/gui/file/d
 
 Все сборки открыты. Поддержать разработку и предложить одиночную игру можно добровольно на [Boosty](https://boosty.to/cd_tixo).
 
-Все проекты автора: [каталог на сайте](https://neoru-droid.github.io/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram (@neoru_droid)](https://t.me/neoru_droid)
+Все проекты автора: [каталог на сайте](https://neoru-droid.com/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram (@neoru_droid)](https://t.me/neoru_droid)
 
 Лицензия: [MIT](LICENSE)
 
